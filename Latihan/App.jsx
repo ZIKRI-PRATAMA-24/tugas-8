@@ -34,7 +34,7 @@ function App() {
     return (
         <div className="container">
             <h1 className="bg-primary text-light text-center w-50 mx-auto rounded-3 border border-3 border-black    ">
-                List Hero MLBB
+                List Gambar
             </h1> 
             <div className="row mt-4">
                 {heroMLBB.map((hero, index) => (
@@ -56,5 +56,6 @@ function App() {
         </div>
     )
 }
+
 
 export default App;
